@@ -3,7 +3,49 @@
 @tailwind utilities;
 
 :root {
-  --color-light-bg: #abc4aa;
+  /* Primary Colors */
+  --color-primary: #283618;        /* Deep forest green - stability, growth */
+  --color-secondary: #bc6c25;      /* Rich gold - achievement, quality */
+  --color-accent: #606c3885;         /* Olive green - balance, harmony */
+  --color-background: #fefae0;     /* Pale gold - warmth, clarity */
+  
+  /* Text Colors */
+  --color-text-primary: #1a1f16;
+  --color-text-secondary: #4a5c2a;
+  --color-text-light: #ffffff;
+  --color-text-dark: #0f120a;
+  --color-text-muted: #9ca3af;
+
+  /* CTA Colors */
+  --color-cta: #dda15e;            /* Warm amber - inviting action */
+  
+  /* Background Colors */
+  --color-bg-light: #ffffff;
+  --color-bg-dark: #283618;
+  --color-bg-accent: #fefae0;
+  
+  /* Border Colors */
+  --color-border-light: #e9edc9;
+  --color-border-medium: #ccd5ae;
+  --color-border-dark: #606c38;
+}
+
+[data-theme="dark"] {
+  --color-primary: #bc6c25;
+  --color-secondary: #606c38;
+  --color-accent: #7d8476;
+  --color-background: #1a1f16;
+  --color-text-primary: #f2f1ea;
+  --color-text-secondary: #f6f7f3;
+  --color-text-light: #fefae0;
+  --color-text-dark: #1a1f16;
+  --color-cta: #dda15e;
+  --color-bg-light: #283618;
+  --color-bg-dark: #fefae0;
+  --color-bg-accent: #1a1f16;
+  --color-border-light: #4a5c2a;
+  --color-border-medium: #606c38;
+  --color-border-dark: #bc6c25;
 }
 
 .bg-web-dark-bg {

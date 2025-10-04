@@ -5,7 +5,7 @@ const Alert = ({ text, type }) => {
 
   return (
     <div
-      className={`${bgColor} text-white px-4 py-3 rounded fixed top-5 left-1/2 transform -translate-x-1/2 z-50 shadow-lg`}
+      className={`${bgColor} text-light px-4 py-3 rounded fixed top-5 left-1/2 transform -translate-x-1/2 z-50 shadow-lg`}
     >
       {text}
     </div>

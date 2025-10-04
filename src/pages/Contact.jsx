@@ -3,6 +3,7 @@ import useAlert from "../hooks/useAlert";
 import Alert from "../components/Alert";
 import Form from "../components/Form";
 import school from "../assets/school.jpg";
+import { CONTACT_FEATURES } from "../static/constant";
 
 const Contact = () => {
   const [isLoading, setIsLoading] = useState(false);
@@ -20,12 +21,12 @@ const Contact = () => {
   };
 
   return (
-    <div className="min-h-screen w-full text-[#675D50] font-semibold px-6 md:px-16 py-12">
+    <div className="min-h-screen w-full text-primary font-semibold px-6 md:px-16 py-12">
       {alert.show && <Alert {...alert} />}
 
       <div className="max-w-6xl mx-auto text-center md:text-left mb-12">
         <h1 className="text-4xl font-bold mb-4">Contact Us</h1>
-        <p className="text-[#1c291c] max-w-2xl">
+        <p className="text-secondary dark:text-secondary max-w-2xl">
           Reach out for demos, onboarding, pricing, or support. Parents can
           include student details for faster assistance.
         </p>
@@ -36,18 +37,19 @@ const Contact = () => {
           <img src={school} alt="School" className="rounded-xl shadow-xl" />
 
           <ul className="space-y-3">
-            <li className="flex items-center gap-2 text-[#1c291c]">
-              <span className="w-2 h-2 bg-[#675D50] rounded-full"></span>
+            {/* <li className="flex items-center gap-2 text-text-dark">
+              <span className="w-2 h-2 bg-primary rounded-full"></span>
               Fast support
-            </li>
-            <li className="flex items-center gap-2 text-[#1c291c]">
-              <span className="w-2 h-2 bg-[#675D50] rounded-full"></span>
-              Secure data
-            </li>
-            <li className="flex items-center gap-2 text-[#1c291c]">
-              <span className="w-2 h-2 bg-[#675D50] rounded-full"></span>
-              Built for schools
-            </li>
+            </li> */}
+            {CONTACT_FEATURES.map((feature, index) => (
+              <li className="flex items-center gap-2 text-secondary dark:text-secondary">
+                <span
+                  className="w-2 h-2 bg-primary rounded-full"
+                  key={index}
+                ></span>
+                {feature.data}
+              </li>
+            ))}
           </ul>
         </div>
         <Form isLoading={isLoading} handleSubmit={handleSubmit} />

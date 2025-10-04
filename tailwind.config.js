@@ -4,9 +4,26 @@ export default {
   theme: {
     extend: {
       colors: {
-        "light-bg": "#ABC4AA",
-        "text-color": "#F3DEBA",
-        "cursor-color": "#F3DEBA",
+        primary: 'var(--color-primary)',
+        secondary: 'var(--color-secondary)',
+        accent: 'var(--color-accent)',
+        background: 'var(--color-background)',
+        cta: 'var(--color-cta)', // Add this line
+        'text-dark': 'var(--color-text-dark)',
+        'text-light': 'var(--color-text-light)',
+        'border-light': 'var(--color-border-light)',
+        'border-medium': 'var(--color-border-medium)',
+        'border-dark': 'var(--color-border-dark)',
+      },
+      backgroundColor: {
+        'light-bg': 'var(--color-bg-light)',
+        'bg-accent': 'var(--color-bg-accent)',
+        'bg-dark': 'var(--color-bg-dark)',
+      },
+      borderColor: {
+        'border-light': 'var(--color-border-light)',
+        'border-medium': 'var(--color-border-medium)',
+        'border-dark': 'var(--color-border-dark)',
       },
       keyframes: {
         "blur-out-scale-down": {
@@ -50,4 +67,5 @@ export default {
     },
   },
   plugins: [],
+  darkMode: 'class',
 };

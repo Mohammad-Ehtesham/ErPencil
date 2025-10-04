@@ -5,8 +5,8 @@ import ScrollToTop from "../components/Scrolltotop";
 
 const MainLayout = () => {
   return (
-    <div className="min-h-screen flex flex-col bg-light-bg">
-      <header className="sticky top-0 z-50 bg-light-bg/90 backdrop-blur border-b border-gray-200">
+    <div className="min-h-screen flex flex-col bg-background">
+      <header className="sticky top-0 z-50 bg-background/90 backdrop-blur border-b border-custom-light">
         <Header />
       </header>
       <ScrollToTop />
